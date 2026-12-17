@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive Activity | AIVA: Case Study of AI in Healthcare</title>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js?v=2" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+<p class="site-title">AIVA: Case Study of AI in Healthcare</p>
+<p class="subtitle">Lucy Blaney, Nima Dahir, Emily Nachreiner</p>
+</header>
+<nav class="main-nav" aria-label="Main navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="background.html">Background</a></li>
+<li><a href="ethics.html">Ethical Challenges</a></li>
+<li><a href="stakeholders.html">Stakeholders</a></li>
+<li><a href="solutions.html">Potential Solutions</a></li>
+<li><a href="activity.html" aria-current="page">Interactive Activity</a></li>
+<li><a href="discussion.html">Discussion Questions</a></li>
+<li><a href="sources.html">Sources/References</a></li>
+</ul>
+</nav>
+<main id="main" tabindex="-1">
+
+<h1>Interactive Activity</h1>
+<p>Read a sample AIVA response to a question a patient may have about post-operation care, then choose whether you would follow up with a nurse.</p>
+<noscript><p>This activity needs JavaScript. Please turn it on in your browser.</p></noscript>
+<div id="quiz" hidden>
+<p id="q-progress"></p>
+<h2 id="q-title" tabindex="-1"></h2>
+<h3>AIVA Response (sample)</h3>
+<blockquote id="q-answer"></blockquote>
+<form id="q-form">
+<fieldset>
+<legend>Would you follow up with a nurse about this answer?</legend>
+<p><label><input type="radio" name="follow" value="yes"> Yes, I would follow up with a nurse</label></p>
+<p><label><input type="radio" name="follow" value="no"> No, I would not follow up with a nurse</label></p>
+</fieldset>
+<button type="submit">Submit my choice</button>
+</form>
+<div id="q-feedback" aria-live="polite" tabindex="-1"></div>
+<div class="quiz-nav">
+<button type="button" id="q-prev">Previous question</button>
+<button type="button" id="q-next">Next question</button>
+</div>
+</div>
+
+<nav class="pager" aria-label="Previous and next page">
+<a class="pager-link" href="solutions.html">Previous page: Potential Solutions</a><a class="pager-link next" href="discussion.html">Next page: Discussion Questions</a>
+</nav>
+</main>
+<footer>
+<p class="placeholder">CSCI 263, Last updated: 12/16/26</p>
+</footer>
+</body>
+</html>
