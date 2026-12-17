@@ -3,7 +3,7 @@
 **Lucy Blaney, Nima Dahir, Emily Nachreiner**
 CSCI 263 Final Project
 
-**Live site:** [add your GitHub Pages link here]
+**Live site:** https://nimadahir.github.io/AIVA-Case-Study/index.html
 
 ## About the project
 
